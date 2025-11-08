@@ -1,0 +1,11 @@
+.git
+.gitignore
+apps/*/log/*
+apps/*/tmp/*
+apps/*/node_modules
+.bundle
+.bundle/*
+bundle
+.bundle-cache
+vendor
+vendor/bundle

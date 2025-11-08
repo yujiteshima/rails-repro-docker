@@ -1,0 +1,32 @@
+# rails-repro-docker / docker-compose.yml
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rails-repro:latest
+    volumes:
+      - ./:/workspace
+      - bundle:/bundle
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+    environment:
+      - RUBYOPT=--yjit
+      - QUIET=1
+    ports:
+      - "3000:3000"
+  # Optional Postgres for DB-backed repros. Start with: docker compose up -d db
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  bundle:
+  pgdata:

@@ -1,0 +1,94 @@
+# Rails
+*.rbc
+capybara-*.html
+.rspec
+/db/*.sqlite3
+/db/*.sqlite3-*
+/public/system
+/coverage/
+/spec/tmp
+*.orig
+rerun.txt
+pickle-email-*.html
+
+# Rails cache & logs
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Rails encryption keys
+/config/master.key
+/config/credentials/*.key
+
+# Ruby
+*.gem
+*.rbc
+/.config
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+.bundle/
+vendor/bundle
+
+# Documentation
+/doc/
+/rdoc/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+
+# Node modules (if using JS bundling)
+node_modules/
+/app/assets/builds/*
+!/app/assets/builds/.keep
+yarn-error.log
+package-lock.json
+
+# Editor & IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.settings
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Ignore apps directory artifacts (keep the structure but ignore generated files)
+apps/*/tmp/*
+apps/*/log/*
+apps/*/storage/*
+apps/*/.byebug_history
+apps/*/public/assets
+apps/*/public/packs
+apps/*/public/packs-test
+apps/*/node_modules
+apps/*/yarn-error.log
+apps/*/package-lock.json
+apps/*/.env
+apps/*/.bundle
+apps/*/vendor/bundle
+
+# Keep .keep files
+!**/.keep
